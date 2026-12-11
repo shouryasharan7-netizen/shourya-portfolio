@@ -81,5 +81,5 @@ npm run start
 Feel free to use the layout or architecture for your own portfolio. If you want to get in touch:
 
 - **Website**: [shouryasharan.xyz](https://www.shouryasharan.xyz)
-- **Email**: [shouryasharan27@gmail.com](mailto:shouryasharan27@gmail.com)
+- **Email**: [shouryasharan7@gmail.com](mailto:shouryasharan7@gmail.com)
 - **GitHub**: [@shouryasharan7-netizen](https://github.com/shouryasharan7-netizen)

@@ -3,7 +3,7 @@
 export const meta = {
   name:     "Shourya Sharan",
   location: "Nagpur, India",
-  email:    "shouryasharan27@gmail.com",
+  email:    "shouryasharan7@gmail.com",
   github:   "https://github.com/shouryasharan7-netizen",
   phone:    "+91 76666 56784",
 };
