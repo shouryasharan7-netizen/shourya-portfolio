@@ -2,6 +2,8 @@
 
 The personal website and portfolio for [Shourya Sharan](https://www.shouryasharan.xyz).
 
+![Portfolio Preview](docs/preview.png)
+
 I rebuilt this from scratch to keep things fast, minimal, and straightforward. Previous iterations had heavy 3D canvases, canvas particle systems, and audio engines that slowed down page loads and distracted from the actual content. This version gets rid of the gimmicks and focuses on clean typography, snappy load times, and a calm reading experience.
 
 ---
